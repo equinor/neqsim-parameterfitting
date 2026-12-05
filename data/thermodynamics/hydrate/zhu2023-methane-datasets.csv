@@ -1,0 +1,77 @@
+scope_id,reference,doi,system,source_table,meg_wt_pct,phases,Tmin_K,Tmax_K,Pmin_MPa,Pmax_MPa,n_points,n_entered,zhu_train_or_test,aadt_cash_K,aadt_multiflash_K,aadt_csmgem_K,status,exclusion_reason,notes
+1,Adisasmito et al. (1991),10.1021/je00001a020,methane + water,S9,,Lw-H-V,273.4,286.4,2.68,10.57,11,11,Tr,0.106,0.105,0.109,entered,,
+2,Aghajanloo et al. (2020),10.1016/j.jngse.2020.103549,methane + water,S9,,Lw-H-V,283.1,288.4,7.13,13.16,7,7,Tr,0.098,0.106,0.075,entered,,
+3,Blanc and Tournier-Lasserve (1990),,methane + water,S9,,Lw-H-V,279.65,305.15,5.0,92.0,12,0,Te,0.235,0.225,0.259,excluded,"unobtainable: Blanc and Tournier-Lasserve (1990), World Oil 211, 63 et seq., is a trade-magazine article with no DOI or online archive reachable through University of Nottingham access (checked 2026-12-05); not in NIST SRD 156.",
+4,Bottger et al. (2016),10.1016/j.fluid.2015.03.041,methane + water,S9,,Lw-H-V,274.19,285.14,2.945,8.895,13,13,Te,0.117,0.055,0.125,entered,,
+5,Chen et al. (2009),10.1016/S1004-9541(08)60256-6,methane + water,S9,,Lw-H-V,276.95,286.85,3.88,11.08,6,6,Te,0.201,0.158,0.167,entered,,
+6,Clarke and Bishnoi (2001),10.1002/cjce.5450790122,methane + water,S9,,Lw-H-V,274.65,281.15,3.187,7.487,21,0,Te,1.023,0.945,1.042,excluded,"inconsistent: Clarke and Bishnoi (2001) is a decomposition-kinetics study. NIST SRD 156 shows three different pressures at each temperature (e.g. 3.317, 3.416 and 3.887 MPa at 275.15 K), i.e. driving-force conditions, not equilibrium points; all three models in Zhu et al. are ~1 K off on this set.",
+7,de Menezes et al. (2020),10.1016/j.fluid.2020.112590,methane + water,S9,,Lw-H-V,281.01,305.26,5.5,100.0,11,11,Tr,0.393,0.786,0.324,entered,,
+8,de Roo et al. (1983),10.1002/aic.690290420,methane + water,S9,,Lw-H-V,273.3,286.0,2.69,10.04,9,9,Te,0.212,0.184,0.186,entered,,
+9,Deaton and Frost (1946),,methane + water,S9,,Lw-H-V,273.7,285.9,2.77,9.78,13,13,Te,0.066,0.132,0.06,entered,,"NIST cites Deaton and Frost, USBM Monograph 8 (1946); the SI cites the Oil Gas J. summary by Frost and Deaton. Same 13 points."
+10,Deng et al. (1993),,methane + water,S9,,Lw-H-V,274.9,284.85,3.0,9.0,5,5,Te,0.256,0.279,0.201,entered,,Conference paper - may be hard to obtain
+11,Dickens et al. (1994),10.1029/94GL01858,methane + water,S9,,Lw-H-V,276.1,285.4,3.45,9.58,7,7,Te,0.154,0.186,0.154,entered,,
+12,Dyadin and Aladko (1996),,methane + water,S9,,Lw-H-V,287.0,308.6,8.0,133.0,6,6,Te,0.609,0.817,0.59,entered,,Conference paper - may be hard to obtain; NIST holds 26 points to 1000 MPa; the 6 inside the SI range were entered (308.7 K in NIST vs Tmax 308.6 K in the SI).
+13,Galloway et al. (1970),10.1021/i160034a008,methane + water,S9,,Lw-H-V,283.2,288.7,7.1,13.11,4,4,Te,0.188,0.193,0.272,entered,,
+14,Gayet et al. (2005),10.1016/j.ces.2005.04.069,methane + water,S9,,Lw-H-V,275.15,300.15,3.17,54.53,26,26,Tr,0.116,0.151,0.076,entered,,
+15,Guo et al. (1992),,methane + water,S9,,Lw-H-V,273.4,286.4,2.68,10.57,11,0,Te,0.106,0.105,0.109,excluded,"duplicate: the SI row repeats the Adisasmito et al. (1991) statistics exactly (11 points, same ranges and AADTs). NIST SRD 156 records a single methane point for Guo et al. (1992) (273.43 K, 2.78 MPa), so the row cannot be a separate 11-point data set.",Possible duplicate of Adisasmito et al. (1991) (identical ranges and errors) - check before entering; Conference paper - may be hard to obtain
+16,Hachikubo et al. (2002),,methane + water,S9,,I-H-V,268.4,271.28,2.324,2.527,2,2,Te,1.148,0.863,1.721,entered,,Conference paper - may be hard to obtain; Ice-hydrate-vapour (NIST phases 1-I-G); tracker phase corrected from Lw-H-V. NIST holds a second 2-point run (data set 57) not used by Zhu et al.
+17,Hu et al. (2017a),10.1021/acs.jced.7b00292,methane + water,S9,,Lw-H-V,295.75,309.85,34.3,150.1,5,5,Te,0.317,0.662,0.178,entered,,
+18,Hu et al. (2017b),10.1002/aic.15846,methane + water,S9,,Lw-H-V,295.75,309.85,34.3,150.13,5,0,Te,0.317,0.662,0.178,excluded,"duplicate: Hu et al. (2017b, AIChE J. 63, 5111) is a correlation paper; its data tables collect literature studies and cite the Hu et al. measurements, and its SI row matches Hu et al. (2017a) in N, T range, Pmin and all three AADTs. The measurements are entered once, from 2017a (checked 2026-12-05).",Possible duplicate of Hu et al. (2017a) (identical ranges and errors) - check before entering
+19,Hutz and Englezos (1996),10.1016/0378-3812(95)02951-6,methane + water,S9,,Lw-H-V,274.6,285.35,3.021,9.35,7,7,Te,0.215,0.199,0.19,entered,,
+20,Jager (2001),,methane + water,S9,,Lw-H-V,278.1,302.1,4.05,72.85,11,11,Tr,0.398,0.581,0.363,entered,,Thesis - may need interlibrary loan
+21,Jager and Sloan (2001),10.1016/S0378-3812(01)00459-9,methane + water,S9,,Lw-H-V,291.86,303.48,20.19,72.26,12,12,Tr,0.312,0.371,0.309,entered,,
+22,Javanmardi et al. (2012),10.1021/je2013846,methane + water,S9,,Lw-H-V,274.7,282.0,3.05,6.29,7,7,Te,0.159,0.24,0.155,entered,,
+23,Jhaveri and Robinson (1965),10.1002/cjce.5450430207,methane + water,S9,,Lw-H-V,273.2,294.3,2.65,28.57,8,0,Te,0.211,0.232,0.162,excluded,"unobtainable: Jhaveri and Robinson (1965) did not print their data; the paper's footnote states that Tables 1-4 were deposited with the National Depository of Unpublished Data (National Research Council, Ottawa), copies on request. The paper shows the methane points only in Figure 1.",
+24,Kamari et al. (2017),10.1016/j.jct.2017.07.030,methane + water,S9,,Lw-H-V,274.3,285.8,2.92,9.54,17,17,Tr,0.04,0.063,0.06,entered,,
+25,Kharrat and Dalmazzone (2003),10.1016/S0021-9614(03)00121-6,methane + water,S9,,Lw-H-V,281.2,284.0,5.73,7.68,3,3,Te,0.246,0.282,0.294,entered,,
+26,Kobayashi and Katz (1949),10.2118/949066-G,methane + water,S9,,Lw-H-V,295.7,295.9,33.99,35.3,2,2,Te,0.347,0.532,0.271,entered,,NIST holds 4 points to 77.5 MPa; the 2 inside the SI range were entered.
+27,Komai et al. (1997),,methane + water,S9,,Lw-H-V,278.15,291.15,4.2,18.6,8,8,Te,0.332,0.369,0.323,entered,,Conference paper - may be hard to obtain
+28,Lafond et al. (2012),10.1016/j.jct.2011.12.023,methane + water,S9,,Lw-H-V,279.72,285.2,5.0,9.0,5,5,Te,0.05,0.074,0.084,entered,,
+29,Lim et al. (2017),10.1016/j.jct.2016.11.012,methane + water,S9,,Lw-H-V,281.5,291.6,5.7,19.61,6,6,Te,0.19,0.203,0.244,entered,,
+30,Maekawa (2001),10.2343/geochemj.35.59,methane + water,S9,,Lw-H-V,274.2,288.2,2.9,12.6,30,30,Tr,0.107,0.114,0.145,entered,,
+31,Maekawa (2008a),10.1016/j.fluid.2008.02.006,methane + water,S9,,Lw-H-V,274.6,286.9,3.0,10.8,9,9,Tr,0.107,0.163,0.125,entered,,
+32,Marshall et al. (1964a),10.1002/aic.690100214,methane + water,S9,,Lw-H-V,290.2,306.7,15.9,110.8,11,11,Tr,0.133,0.218,0.183,entered,,NIST holds 20 points to 397 MPa; the 11 inside the SI range (to 110.8 MPa) were entered.
+33,McLeod and Campbell (1961),10.2118/1566-G-PA,methane + water,S9,,Lw-H-V,285.7,301.6,9.62,68.09,9,9,Te,0.174,0.3,0.115,entered,,"NIST lists 10 points, one an exact repeat (285.7 K, 9.618 MPa); the repeat was dropped, leaving the 9 Zhu et al. used."
+34,Mohammadi et al. (2003),10.1021/je025608x,methane + water,S9,,Lw-H-V,278.85,278.85,4.72976,4.72976,1,1,Te,0.243,0.175,0.251,entered,,
+35,Mohammadi et al. (2005),10.1002/aic.10526,methane + water,S9,,Lw-H-V,274.6,298.3,3.06,47.863,11,11,Te,0.179,0.246,0.138,entered,,
+36,Mu et al. (2018),10.1016/j.jct.2017.08.018,methane + water,S9,,Lw-H-V,275.54,286.35,3.163,10.143,10,10,Tr,0.17,0.212,0.166,entered,,
+37,Nakamura et al. (2003),10.1016/S0009-2509(02)00518-3,methane + water,S9,,Lw-H-V,274.25,285.78,2.92,9.54,17,17,Te,0.012,0.066,0.054,entered,,
+38,Nakano et al. (1999),10.1021/je980152y,methane + water,S9,,Lw-H-V,305.08,308.74,98.0,138.0,3,3,Te,0.372,0.773,0.205,entered,,NIST holds 16 points to 493 MPa; the 3 inside the SI range were entered.
+39,Nixdorf and Oellrich (1997),10.1016/S0378-3812(97)00141-6,methane + water,S9,,Lw-H-V,273.49,293.57,2.716,24.959,30,30,Tr,0.051,0.09,0.052,entered,,
+40,Ohgaki et al. (1996),10.1252/jcej.29.478,methane + water,S9,,Lw-H-V,280.3,280.3,5.46,5.46,1,1,Te,0.205,0.151,0.192,entered,,
+41,Ohmura et al. (2002),10.1021/ef0200727,methane + water,S9,,Lw-H-V,275.0,275.0,3.7,3.7,1,0,Te,1.639,1.542,1.69,excluded,"not an equilibrium measurement: Ohmura et al. (2002, Energy & Fuels 16, 1141) report 275.0 K and 3.7 MPa as the operating condition of their water-spray hydrate-formation experiments (chamber cooled to 275.0 K, methane delivered at 3.7 MPa), i.e. a driving force, not a dissociation point; all three models in Zhu et al. are about 1.6 K off.",
+42,Pahlavanzadeh et al. (2020),10.1021/acs.jced.9b01108,methane + water,S9,,Lw-H-V,275.3,279.26,3.2,4.74,5,5,Tr,0.126,0.146,0.117,entered,,
+43,Roberts et al. (1940),,methane + water,S9,,Lw-H-V,280.9,286.7,5.847,10.8,3,3,Te,0.2,0.184,0.123,entered,,NIST holds 4 Lw-H-V points; the 3 inside the SI range were entered (273.2 K point left out).
+44,Saberi et al. (2018),10.1016/j.fluid.2017.11.034,methane + water,S9,,Lw-H-V,279.0,282.1,4.73,6.73,6,6,Te,0.249,0.215,0.236,entered,,
+45,Sabil et al. (2014),10.1021/je500453j,methane + water,S9,,Lw-H-V,280.15,288.65,5.55,15.29,9,9,Te,0.671,0.662,0.59,entered,,
+46,Sadeq et al. (2017),10.1016/j.jngse.2016.12.025,methane + water,S9,,Lw-H-V,279.45,292.95,5.0,25.0,6,6,Te,0.464,0.489,0.383,entered,,
+47,Sami et al. (2013),10.1016/j.jct.2013.05.050,methane + water,S9,,Lw-H-V,279.9,283.56,5.25,7.98,4,4,Te,0.405,0.363,0.368,entered,,
+48,Servio and Englezos (2002),10.1021/je0102255,methane + water,S9,,Lw-H-V,276.25,282.05,3.5,6.5,3,3,Te,0.106,0.291,0.072,entered,,Lw-H-V data set; NIST also holds Lw-H points from this paper.
+49,Smelik and King (1997),10.2138/am-1997-1-211,methane + water,S9,,Lw-H-V,273.0,284.5,2.482,8.356,6,6,Te,0.325,0.416,0.222,entered,,
+50,Sun et al. (2018),10.1016/j.fluid.2017.10.013,methane + water,S9,,Lw-H-V,280.9,289.0,5.7,14.0,9,9,Tr,0.071,0.07,0.042,entered,,
+51,Svartas and Fadnes (1992),,methane + water,S9,,Lw-H-V,271.8,297.1,2.41,39.31,12,0,Te,0.216,0.334,0.189,excluded,"unobtainable: Svartas and Fadnes (1992), ISOPE-I-92-087 (OnePetro), is sold per paper and not covered by University of Nottingham access (checked 2026-12-05); not in NIST SRD 156.",Conference paper - may be hard to obtain
+52,"Svartas and Fadnes (1992), 0.57 wt% MeOH",,methane + water,S9,,Lw-H-V,299.2,299.2,49.96,49.96,1,0,Te,0.055,0.197,0.109,excluded,outside scope: the system contains 0.57 wt% methanol (not methane + water or methane + MEG); belongs to a methanol extension.,
+53,Thakore and Holder (1987),10.1021/ie00063a011,methane + water,S9,,Lw-H-V,274.35,281.2,2.87,6.1,7,6,Te,0.484,0.435,0.469,entered,,6 of 7 points entered
+54,Verma (1974),,methane + water,S9,,Lw-H-V,275.2,291.2,3.02,18.55,7,5,Te,0.176,0.219,0.19,entered,,NIST holds 5 points (274.6-291.16 K); the SI reports 7 from 275.2 K. Two points missing and Tmin differs: check the conference paper.
+55,Ward et al. (2015),10.1021/je500657f,methane + water,S9,,Lw-H-V,276.29,285.57,3.53,9.38,8,8,Tr,0.067,0.075,0.042,entered,,
+56,Xiao et al. (2019),10.1002/ese3.569,methane + water,S9,,I-H-V,263.15,268.15,1.93,2.24,2,0,Tr,0.528,0.16,1.159,excluded,"not experimental: Xiao et al. (2019), Section 3.1, state that the Table 1 temperature-pressure conditions were obtained by numerical simulation with the CSMHYD program (model output, not measurements).",Below 273 K (ice phase) - check NeqSim handles ice-hydrate-vapour
+57,Xu et al. (2017),10.1016/j.jct.2016.09.004,methane + water,S9,,Lw-H-V,285.65,291.65,9.5,20.1,4,4,Te,0.094,0.122,0.119,entered,,
+58,Yang et al. (2001),10.1016/S0378-3812(01)00456-3,methane + water,S9,,Lw-H-V,276.5,286.3,3.68,9.66,10,10,Tr,0.185,0.18,0.2,entered,,
+59,Yasuda and Ohmura (2008),10.1021/je800396v,methane + water,S9,,I-H-V,244.2,272.9,0.971,2.543,17,17,Tr,0.512,0.717,0.388,entered,,Below 273 K (ice phase) - check NeqSim handles ice-hydrate-vapour
+60,Robinson and Ng (1986),10.2118/86-04-01,methane + water + MEG,S32,10.0,Lw-H-V,270.2,287.1,2.42,15.6,4,4,,0.297,0.402,0.165,entered,,
+61,Robinson and Ng (1986),10.2118/86-04-01,methane + water + MEG,S32,30.0,Lw-H-V,267.6,280.1,3.77,16.38,5,5,,0.705,0.506,0.183,entered,,
+62,Robinson and Ng (1986),10.2118/86-04-01,methane + water + MEG,S32,50.0,Lw-H-V,263.4,266.5,9.89,15.24,3,3,,0.776,0.18,2.128,entered,,
+63,Eichholz et al. (2004),10.1021/je034179f,methane + water + MEG,S32,19.16,Lw-H-V,266.5,279.5,2.136,8.62,3,3,,0.834,0.926,0.299,entered,,
+64,Mohammadi and Richon (2011a),10.1021/je2005038,methane + water + MEG,S32,65.0,Lw-H-V,247.4,250.7,10.38,18.32,3,3,,0.802,0.75,7.517,entered,,
+65,Haghighi et al. (2009a),10.1016/j.fluid.2008.10.006,methane + water + MEG,S32,10.0,Lw-H-V,279.4,293.95,6.379,37.448,3,3,,0.046,0.121,0.112,entered,,
+66,Haghighi et al. (2009a),10.1016/j.fluid.2008.10.006,methane + water + MEG,S32,20.0,Lw-H-V,277.75,289.25,7.159,29.917,3,3,,0.558,0.319,0.346,entered,,
+67,Haghighi et al. (2009a),10.1016/j.fluid.2008.10.006,methane + water + MEG,S32,30.0,Lw-H-V,273.35,284.8,6.862,31.69,3,3,,0.828,0.438,0.193,entered,,
+68,Haghighi et al. (2009a),10.1016/j.fluid.2008.10.006,methane + water + MEG,S32,40.0,Lw-H-V,264.95,279.05,5.055,31.386,4,4,,0.972,0.362,0.605,entered,,
+69,Haghighi et al. (2009a),10.1016/j.fluid.2008.10.006,methane + water + MEG,S32,50.0,Lw-H-V,265.35,271.55,12.621,30.91,3,3,,1.151,0.285,2.582,entered,,
+70,Mohammadi and Richon (2010b),10.1021/ie901357m,methane + water + MEG,S32,6.9,Lw-H-V,271.8,284.7,2.79,10.42,10,10,,0.239,0.172,0.345,entered,,
+71,Mohammadi and Richon (2010b),10.1021/ie901357m,methane + water + MEG,S32,10.0,Lw-H-V,271.9,283.4,2.91,9.93,5,5,,0.216,0.261,0.183,entered,,
+72,Mohammadi and Richon (2010b),10.1021/ie901357m,methane + water + MEG,S32,20.0,Lw-H-V,270.4,279.8,3.06,9.41,4,4,,0.827,0.844,0.396,entered,,
+73,Mohammadi and Richon (2010b),10.1021/ie901357m,methane + water + MEG,S32,35.0,Lw-H-V,268.5,274.6,5.31,10.62,4,4,,1.068,0.861,0.41,entered,,
+74,Mohammadi and Richon (2010b),10.1021/ie901357m,methane + water + MEG,S32,50.0,Lw-H-V,258.7,263.7,5.67,10.11,4,4,,0.597,0.266,1.551,entered,,
+75,Xiao et al. (2019),10.1002/ese3.569,methane + water,S9,,Lw-H-V,273.15,303.15,2.64,65.81,7,0,Tr,0.653,0.586,0.719,excluded,"not experimental: same Table 1 of Xiao et al. (2019), computed with the CSMHYD program (Section 3.1).",
+76,Yasuda and Ohmura (2008),10.1021/je800396v,methane + water,S9,,Lw-H-V,272.9,274.7,2.53,3.016,13,13,Tr,0.19,0.355,0.074,entered,,
