@@ -194,7 +194,7 @@ def check_data_quality(
         Quality metrics including:
         - n_points: Number of data points
         - n_missing: Number of missing values
-        - n_outliers: Number of potential outliers (>3σ)
+        - n_outliers: Number of potential outliers (modified z-score > 3.5)
         - value_range: (min, max) of values
         - has_uncertainty: Whether uncertainty data is available
         - mean_uncertainty_percent: Average relative uncertainty
@@ -220,12 +220,17 @@ def check_data_quality(
     # Value range
     quality['value_range'] = (values.min(), values.max())
     
-    # Outlier detection (values > 3 standard deviations from mean)
-    if len(values.dropna()) > 3:
-        mean = values.mean()
-        std = values.std()
-        outliers = (np.abs(values - mean) > 3 * std)
-        quality['n_outliers'] = outliers.sum()
+    # Outlier detection: modified z-score from the median absolute deviation
+    # (Iglewicz and Hoaglin, 1993). A mean/standard-deviation test cannot flag
+    # anything in small samples: with n points no value lies more than
+    # (n - 1) / sqrt(n) sample standard deviations from the mean.
+    present = values.dropna()
+    if len(present) > 3:
+        median = present.median()
+        mad = (present - median).abs().median()
+        if mad > 0:
+            modified_z = 0.6745 * (present - median).abs() / mad
+            quality['n_outliers'] = int((modified_z > 3.5).sum())
     
     # Uncertainty analysis
     if uncertainty_column and uncertainty_column in df.columns:
