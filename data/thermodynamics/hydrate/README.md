@@ -3,6 +3,8 @@
 Measured three-phase hydrate dissociation points (hydrate + water-rich phase + vapour), one row per
 point, for use in validating and fitting NeqSim's hydrate models.
 
+Compiled and contributed by [@HaidarAlg](https://github.com/HaidarAlg).
+
 | File | System | Points | Data sets |
 |---|---|---:|---:|
 | `methane-water.csv` | methane + water, liquid water (Lw-H-V, 2.5-150 MPa) and ice (I-H-V) | 449 | 51 |
