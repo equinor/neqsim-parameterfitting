@@ -54,6 +54,7 @@ public class WaxFunctionTest {
                 function.setInitialGuess(guess);
                 sample.setThermodynamicSystem(tempSystem);
                 sampleList.add(sample);
+                i++;
             }
         } catch (Exception ex) {
             logger.error("database error", ex);

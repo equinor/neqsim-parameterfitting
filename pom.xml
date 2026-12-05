@@ -13,16 +13,6 @@
 	<!-- FIXME change it to the project's website -->
 	<url>http://github.com/Equinor/neqsim-formatting</url>
 
-	<repositories>
-		<repository>
-			<id>local_windows</id>
-			<url>${env.%userprofile%}\.m2\repository</url>
-		</repository>
-		<repository>
-			<id>local_mac_linux</id>
-			<url>~/.m2/repository</url>
-		</repository>
-	</repositories>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -30,9 +20,13 @@
 
 	<dependencies>
 		<dependency>
-			<groupId>com.equinor</groupId>
+			<!-- NeqSim 2.5.1 is not on Maven Central (it starts at 3.x), so build against the jar shipped in
+			resources/. It bundles its own dependencies. -->
+			<groupId>com.equinor.neqsim</groupId>
 			<artifactId>neqsim</artifactId>
-			<version>2.5.0</version>
+			<version>2.5.1</version>
+			<scope>system</scope>
+			<systemPath>${project.basedir}/resources/neqsim-2.5.1.jar</systemPath>
 		</dependency>
 		<dependency>
 			<groupId>org.apache.logging.log4j</groupId>
@@ -43,6 +37,12 @@
 			<groupId>org.apache.logging.log4j</groupId>
 			<artifactId>log4j-core</artifactId>
 			<version>2.25.3</version>
+		</dependency>
+		<dependency>
+			<!-- Used by NeqSim's statistics classes; NeqSim declares it provided, so it is not in the jar. -->
+			<groupId>colt</groupId>
+			<artifactId>colt</artifactId>
+			<version>1.2.0</version>
 		</dependency>
 		<dependency>
 			<groupId>org.junit.jupiter</groupId>
